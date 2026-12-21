@@ -12,7 +12,7 @@
 
 ---
 
-<h3 align="left">🤝 Connect With Us</h3>
+<h3 align="left">🤝 Connect With Me</h3>
 
 <p align="left">
   <a href="https://linkedin.com/in/parasverma5035">
@@ -61,8 +61,8 @@
 <a href="https://www.tableau.com/">
 <img src="https://img.icons8.com/color/48/tableau-software.png" width="45" height="45" alt="Tableau"/>
 </a>
- <a href="https://git-scm.com/">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<a href="https://github.com/">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 </p>
 
