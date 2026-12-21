@@ -12,6 +12,8 @@
 
 ---
 
+<h3 align="left">🤝 Connect With Us</h3>
+
 <p align="left">
   <a href="https://linkedin.com/in/parasverma5035">
     <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" width="35" height="35" alt="LinkedIn"/>
@@ -29,8 +31,6 @@
     <img src="https://cdn.simpleicons.org/facebook/1877F2" width="35" height="35" alt="Facebook"/>
   </a>
 </p>
-
-
 
 
 
