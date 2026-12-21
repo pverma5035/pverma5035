@@ -1,4 +1,4 @@
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f6806e88-f348-46dc-98a0-616377868d6d" />
 # Hi there, I'm Paras Kishor Verma(P.K.V) 👋
 
 ### Aspiring Data Analyst | Turning Data into Insights 📊
@@ -14,11 +14,31 @@
 
 ---
 
-### 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/parasverma5035)
+<h3 align="left">🤝 Connect with me</h3>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/pverma5035)
+<p align="left">
+  <a href="https://linkedin.com/in/parasverma5035" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/pverma5035" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://cdn.simpleicons.org/instagram/E4405F" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" height="40" alt="Instagram"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/x/000000" width="40" height="40" alt="X"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://facebook.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="40" height="40" alt="Facebook"/>
+  </a>
+</p>
+
 
 ---
 
