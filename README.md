@@ -1,5 +1,5 @@
 
-# Hi there, I'm Paras Verma 👋
+# Hi there, I'm Paras Kishor Verma(P.K.V) 👋
 
 ### Aspiring Data Analyst | Turning Data into Insights 📊
 
@@ -50,28 +50,6 @@
 
 **Tools:** Excel | SQL | Python | Power BI | Tableau | MySQL | Pandas | NumPy
 
----
-
-### 📂 My Data Analytics Projects
-
-| Project | Tools |
-|---|---|
-| Amazon Sales Dashboard | Power BI, DAX |
-| Bank Branch Performance Dashboard | Power BI |
-| Insurance Claims Analytics | Power BI |
-| Finance Dashboard | Excel |
-
----
-
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pverma5035&show_icons=true&theme=tokyonight)
-
-### 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=pverma5035&theme=tokyonight)
-
----
 
 ### ⭐ Thanks for visiting my profile!
 
