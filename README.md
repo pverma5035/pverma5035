@@ -12,11 +12,9 @@
 
 ---
 
-
-
 <p align="left">
   <a href="https://linkedin.com/in/parasverma5035">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="35" height="35" alt="LinkedIn"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" width="35" height="35" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/pverma5035">
@@ -26,11 +24,13 @@
   <a href="https://instagram.com/">
     <img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" height="35" alt="Instagram"/>
   </a>
-   &nbsp;&nbsp;
+  &nbsp;&nbsp;
   <a href="https://facebook.com/">
     <img src="https://cdn.simpleicons.org/facebook/1877F2" width="35" height="35" alt="Facebook"/>
   </a>
 </p>
+
+
 
 
 
