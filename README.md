@@ -1,4 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f6806e88-f348-46dc-98a0-616377868d6d" />
 # Hi there, I'm Paras Kishor Verma(P.K.V) 👋
 
 ### Aspiring Data Analyst | Turning Data into Insights 📊
