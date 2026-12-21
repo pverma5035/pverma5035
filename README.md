@@ -2,7 +2,6 @@
 
 ### Aspiring Data Analyst | Turning Data into Insights 📊
 
-![Profile Views](https://komarev.com/ghpvc/?username=pverma5035&label=Profile%20Views&color=0e75b6&style=flat)
 
 - 🔭 Currently building real-world Data Analytics projects.
 - 🌱 Learning Advanced SQL, Python, Power BI and DAX.
@@ -27,11 +26,7 @@
   <a href="https://instagram.com/">
     <img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" height="35" alt="Instagram"/>
   </a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/">
-    <img src="https://cdn.simpleicons.org/x/000000" width="35" height="35" alt="X"/>
-  </a>
-  &nbsp;&nbsp;
+   &nbsp;&nbsp;
   <a href="https://facebook.com/">
     <img src="https://cdn.simpleicons.org/facebook/1877F2" width="35" height="35" alt="Facebook"/>
   </a>
