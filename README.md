@@ -63,7 +63,13 @@
 </a>
 </p>
 
-**Tools:** Excel | SQL | Python | Power BI | Tableau | MySQL | Pandas | NumPy
+**Data Analytics:** Excel | SQL | Python | Power BI | Tableau | MySQL | Pandas | NumPy
+
+**AI Tools:** ChatGPT | Claude | Microsoft Copilot
+
+**Web Development:** Laravel | ReactJS | PHP | HTML | CSS | JavaScript | Bootstrap
+
+**Designing Tools:** CorelDRAW | Canva | Adobe Photoshop
 
 
 ### ⭐ Thanks for visiting my profile!
