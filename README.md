@@ -1,4 +1,3 @@
-# pverma5035
 # Hi there, I'm Paras Verma 👋
 
 ### Aspiring Data Analyst | Turning Data into Insights 📊
@@ -46,10 +45,4 @@
 
 **Keep Learning | Keep Exploring | Keep Growing 🚀**
 
-### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pverma5035&show_icons=true&theme=tokyonight)
-
-### 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=pverma5035&theme=tokyonight)
