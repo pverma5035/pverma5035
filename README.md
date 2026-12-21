@@ -1,6 +1,6 @@
 # Hi there, I'm Paras Kishor Verma(P.K.V) 👋
 
-### Aspiring Data Analyst | Turning Data into Insights 📊
+### Aspiring Data Analyst | AI Enthusiast | Full Stack Web Developer 🚀
 
 
 - 🔭 Currently building real-world Data Analytics projects.
@@ -40,7 +40,8 @@
 
 <p align="left">
 <a href="https://www.microsoft.com/en-us/microsoft-365/excel">
-<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Microsoft Excel"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/excel/excel-original.svg"
+       width="45" height="45" alt="Microsoft Excel"/>
 </a>
 <a href="https://www.mysql.com/">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
