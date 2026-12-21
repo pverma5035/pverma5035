@@ -40,7 +40,7 @@
 
 <p align="left">
 <a href="https://www.microsoft.com/en-us/microsoft-365/excel">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/excel/excel-original.svg"
+  <img src="https://img.icons8.com/color/96/microsoft-excel-2019.png"
        width="45" height="45" alt="Microsoft Excel"/>
 </a>
 <a href="https://www.mysql.com/">
