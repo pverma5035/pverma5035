@@ -15,29 +15,29 @@
 ---
 
 
-<h3 align="left">🤝 Connect with me</h3>
 
 <p align="left">
-  <a href="https://linkedin.com/in/parasverma5035" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn"/>
+  <a href="https://linkedin.com/in/parasverma5035">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="35" height="35" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/pverma5035" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
+  <a href="https://github.com/pverma5035">
+    <img src="https://cdn.simpleicons.org/github/181717" width="35" height="35" alt="GitHub"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://cdn.simpleicons.org/instagram/E4405F" target="_blank">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" height="40" alt="Instagram"/>
+  <a href="https://instagram.com/">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" height="35" alt="Instagram"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://x.com/" target="_blank">
-    <img src="https://cdn.simpleicons.org/x/000000" width="40" height="40" alt="X"/>
+  <a href="https://x.com/">
+    <img src="https://cdn.simpleicons.org/x/000000" width="35" height="35" alt="X"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://facebook.com/" target="_blank">
-    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="40" height="40" alt="Facebook"/>
+  <a href="https://facebook.com/">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" width="35" height="35" alt="Facebook"/>
   </a>
 </p>
+
 
 
 ---
