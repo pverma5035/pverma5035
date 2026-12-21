@@ -61,6 +61,10 @@
 <a href="https://www.tableau.com/">
 <img src="https://img.icons8.com/color/48/tableau-software.png" width="45" height="45" alt="Tableau"/>
 </a>
+  <a href="https://github.com/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+       width="45" height="45" alt="GitHub"/>
+</a>
 </p>
 
 **Data Analytics:** Excel | SQL | Python | Power BI | Tableau | MySQL | Pandas | NumPy
